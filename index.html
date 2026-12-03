@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>truck-planner</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-dark"></body>
+  <main class="container py-5">
+    <h1 class="display-4 text-warning fw-bold">Just A Craving Truck Planner</h1>
+    <p class="text-light lead">Where should the truck go?</p>
+
+    <div class="card shadow-sm mb-4 bg-warning">
+      <div class="card-body">
+        <div row-align-items-end g-3">
+            <!-- City Input -->
+            <div class="col-12 col-md-5"></div>
+        <label for "city" class="form-label">City</label>
+        <select id="city" class="form-select">
+        <option value="">Choose a city...</option>
+        <option value="latitude=39.29038&longitude=-76.61219">Baltimore</option>
+        <option value="latitude=29.95465&longitude=-90.07507">New Orleans</option>
+        <option value="latitude=30.26715&longitude=-97.74306">Austin</option>
+        </select>
+        <div>
+            <!-- Days Input -->
+            <div class="col-6 md-3">
+                <label for="days" class="form-label">Days (1 - 16)</label>
+                <input type="number" id="days" class="form-control" min="1" max="16" value="3">
+                </div>
+            <!--Forecast Button-->
+            <div class="col-6 md-4">
+                <button id="forecast" class="btn btn-outline-dark w-100 fw-bold">Get Forecast</button>
+        </div>
+        </div>
+      </div>
+    </div>
+      <p id="status" class="fw-bold"></p>
+  <ul id="results" class="list-group shadow-sm"></ul>
+  <script src="script.js"></script>
+  </main>
+</html>
